@@ -15,7 +15,7 @@ Zoomer application for Linux but c.
 ### Debian
 
 ```console
-$ sudo apt-get install libgl1-mesa-dev libx11-dev libxext-dev libxrandr-dev
+$ sudo apt-get install libgl1-mesa-dev libx11-dev libxext-dev libxrandr-dev libglew-dev
 ```
 
 ## Quick Start
