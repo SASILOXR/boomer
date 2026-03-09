@@ -1,11 +1,11 @@
 [![Tsoding](https://img.shields.io/badge/twitch.tv-tsoding-purple?logo=twitch&style=for-the-badge)](https://www.twitch.tv/tsoding)
 [![Build Status](https://travis-ci.org/tsoding/boomer.svg?branch=master)](https://travis-ci.org/tsoding/boomer)
 
-# Boomer
+# Boomer but c
 
 ![](./demo.gif)
 
-Zoomer application for Linux.
+Zoomer application for Linux but c.
 
 - Development is done on https://twitch.tv/tsoding
 - Archive of the streams: https://www.twitch.tv/collections/HlRy-q69uBXmpQ
@@ -21,12 +21,11 @@ $ sudo apt-get install libgl1-mesa-dev libx11-dev libxext-dev libxrandr-dev
 ## Quick Start
 
 ```console
-$ nimble build
-$ ./boomer --help
+$ make
 $ ./boomer          # to just start using
 ```
 
-## Developer Capabilities
+## Developer Capabilities (unfinished)
 
 For additional Developer Capabilities compile the application with the following flags:
 
@@ -56,10 +55,10 @@ This will enable reloading the shaders with `Ctrl+R`. The shader files (`frag.gl
 Configuration file is located at `$HOME/.config/boomer/config` and has roughly the following format:
 
 ```
-<param-1> = <value-1>
-<param-2> = <value-2>
+<param-1>=<value-1>
+<param-2>=<value-2>
 # comment
-<param-3> = <value-3>
+<param-3>=<value-3>
 ```
 
 You can generate a new config at `$HOME/.config/boomer/config` with `$ boomer --new-config`.
@@ -73,7 +72,7 @@ Supported parameters:
 | drag_friction  | How quickly the movement slows down after dragging |
 | scale_friction | How quickly the zoom slows down after scrolling    |
 
-## Experimental Features Compilation Flags
+## Experimental Features Compilation Flags (unfinished)
 
 Experimental or unstable features can be enabled by passing the following flags to `nimble build` command:
 
@@ -83,15 +82,6 @@ Experimental or unstable features can be enabled by passing the following flags 
 | `-d:mitshm`   | Enables faster Live image update using MIT-SHM X11 extension. Should be used along with `-d:live` to have an effect             |
 | `-d:select`   | Application lets the user to click on te window to "track" and it will track that specific window instead of the whole screen. |
 
-## NixOS Overlay
-
-```
-$ git clone git://github.com/tsoding/boomer.git /path/to/boomer
-$ mkdir -p ~/.config/nixpkgs/overlays
-$ cd ~/.config/nixpkgs/overlays
-$ ln -s /path/to/boomer/overlay/ boomer
-$ nix-env -iA nixos.boomer
-```
 
 ## References
 
